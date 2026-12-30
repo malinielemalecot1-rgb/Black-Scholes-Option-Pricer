@@ -6,6 +6,12 @@ A Python-based financial modelling tool designed to price European options, anal
 
 This personal project was developed to deepen my understanding of financial derivatives, quantitative finance and Python programming.
 
+## Application Preview
+
+![Black-Scholes Option Pricer](black_scholes_preview.png)
+
+*Interactive option pricing, Greeks, implied volatility and sensitivity analysis.*
+
 ## Key Features
 
 - European Call and Put option pricing
