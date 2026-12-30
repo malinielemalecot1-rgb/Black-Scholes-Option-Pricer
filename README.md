@@ -1,5 +1,7 @@
 # Black-Scholes Option Pricer
 
+**Live Demo:** [Launch the interactive Black-Scholes Option Pricer](https://maliniepricer.streamlit.app)
+
 ## Project Overview
 
 A Python-based financial modelling tool designed to price European options, analyse risk sensitivities and calculate implied volatility using the Black-Scholes model.
